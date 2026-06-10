@@ -1,0 +1,18 @@
+[project]
+name = "atividade-py"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "João Pedro M.",email = "sjoao6044@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "atividade", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
