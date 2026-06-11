@@ -85,3 +85,39 @@ m = [[1,1,1,1,1]
     ,[0,0,1,1,1]
     ,[0,0,0,1,1]
     ,[0,0,0,0,1]]
+         
+
+def e_triangular_superior(m):
+    n = len(m)
+    for i in range(n):
+        for j in range(i):        # j vai de 0 até i-1 (abaixo da diagonal)
+            if m[i][j] != 0:
+                return False
+    return True
+
+# Exemplo
+if e_triangular_superior(m)==True:
+    print("Triangulo superior")
+else:
+    print("mentira")
+
+def e_triangular_inferior(matriz):
+    n = len(matriz)
+    for i in range(n):
+        for j in range(i + 1, n):   # j vai de i+1 até n-1 (acima da diagonal)
+            if matriz[i][j] != 0:
+                return False
+    return True
+
+matriz = [
+    [1, 0, 0, 0, 0],
+    [3, 2, 0, 0, 0],
+    [4, 1, 2, 0, 0],
+    [5, 5, 2, 4, 0],
+    [1, 2, 4, 5, 1]
+]
+
+if e_triangular_inferior(matriz)==True:
+    print("Triangulo Inferior")
+else:
+    print("mentira")
